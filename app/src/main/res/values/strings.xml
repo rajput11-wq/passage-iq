@@ -1,0 +1,100 @@
+<resources>
+    <string name="app_name">CloseRead</string>
+
+    <!-- Setup Screen -->
+    <string name="setup_tagline">Read closer. Practice smarter.</string>
+    <string name="setup_hero_desc">Paste any passage to generate balanced comprehension questions with evidence quotes.</string>
+    <string name="passage_label">Passage</string>
+    <string name="passage_placeholder">Paste or type a reading passage here (articles, essays, stories, or exam excerpts)…</string>
+    <string name="action_paste">Paste</string>
+    <string name="action_clear">Clear</string>
+    <string name="word_count_format">%1$d words</string>
+    <string name="read_time_format">~%1$d min read</string>
+    <string name="passage_too_short">Add at least 40 words so there is enough context for thoughtful questions.</string>
+    <string name="passage_hint_ready">Ready to generate questions</string>
+
+    <!-- Difficulty -->
+    <string name="difficulty_label">Difficulty</string>
+    <string name="difficulty_easy">Easy</string>
+    <string name="difficulty_easy_sub">Class 9 · Direct answers &amp; simple English</string>
+    <string name="difficulty_medium">Medium</string>
+    <string name="difficulty_medium_sub">Some inference · Plausible wrong options</string>
+    <string name="difficulty_hard">Hard</string>
+    <string name="difficulty_hard_sub">Competitive exam · Subtle distinctions</string>
+
+    <!-- Question Count -->
+    <string name="question_count_label">Questions</string>
+    <string name="question_count_range">Choose 5 to 10</string>
+    <string name="question_count_value">%1$d questions</string>
+    <string name="action_decrease_count">Decrease question count</string>
+    <string name="action_increase_count">Increase question count</string>
+
+    <!-- Actions -->
+    <string name="action_make_questions">Make questions</string>
+    <string name="action_check_answers">Check answers</string>
+    <string name="action_try_again">Try again</string>
+    <string name="action_new_passage">New passage</string>
+    <string name="action_retry">Retry</string>
+    <string name="action_dismiss">Dismiss</string>
+    <string name="action_undo">Undo</string>
+    <string name="action_highlight">Highlight</string>
+    <string name="action_clear_highlights">Clear</string>
+    <string name="action_jump_to_quote">Show in passage</string>
+    <string name="action_view_passage">Passage</string>
+    <string name="action_view_questions">Questions</string>
+
+    <!-- Loading & Errors -->
+    <string name="loading_title">Crafting your practice set…</string>
+    <string name="loading_subtitle_1">Reading the passage carefully</string>
+    <string name="loading_subtitle_2">Balancing main idea, detail, inference &amp; tone</string>
+    <string name="loading_subtitle_3">Checking distractors and evidence quotes</string>
+    <string name="error_title">Could not generate questions</string>
+    <string name="error_empty_response">The model returned an empty response. Please try again.</string>
+    <string name="error_timeout">Generation timed out. Please try again with a shorter passage or fewer questions.</string>
+    <string name="error_generic">Something went wrong while contacting Gemini. Please check your connection and try again.</string>
+    <string name="clipboard_empty">Your clipboard is empty.</string>
+
+    <!-- Highlighter -->
+    <string name="highlighter_yellow">Yellow</string>
+    <string name="highlighter_green">Green</string>
+    <string name="highlighter_pink">Pink</string>
+    <string name="highlighter_tip_select">Select text to highlight, or tap a highlight to remove it.</string>
+    <string name="highlighter_tip_ready">Tap Highlight to mark %1$d selected characters.</string>
+    <string name="highlight_removed">Highlight removed</string>
+    <string name="highlights_count_format">%1$d marked</string>
+    <string name="highlights_cleared">All highlights cleared</string>
+
+    <!-- Quiz & Results -->
+    <string name="answered_progress_format">%1$d / %2$d answered</string>
+    <string name="unanswered_label">Not answered</string>
+    <string name="score_verdict_excellent">Sharp close reading</string>
+    <string name="score_verdict_good">Strong comprehension</string>
+    <string name="score_verdict_fair">Solid start — review the quotes</string>
+    <string name="score_verdict_keep_going">Worth another careful pass</string>
+    <string name="score_label">Your score</string>
+    <string name="explanation_label">Explanation</string>
+    <string name="evidence_label">Supporting line</string>
+    <string name="answer_correct">Correct</string>
+    <string name="answer_incorrect">Incorrect</string>
+    <string name="question_number_format">Q%1$d</string>
+    <string name="check_answers_hint">Tap to grade &amp; reveal evidence quotes</string>
+    <string name="banner_content_desc">Open hardcover book with yellow, green, and pink highlighter pencils</string>
+    <string name="close_passage_sheet">Close passage</string>
+    <string name="open_passage_sheet">Open passage</string>
+
+    <!-- BYOK API Key Dialog -->
+    <string name="action_cancel">Cancel</string>
+    <string name="action_save">Save</string>
+    <string name="api_key_button_desc">API key settings</string>
+    <string name="api_key_set_chip">Key saved</string>
+    <string name="api_key_add_chip">Add API key</string>
+    <string name="api_key_dialog_title">Your Gemini API key</string>
+    <string name="api_key_dialog_description">Bring your own free Gemini API key. It is stored privately on this device only and sent directly to Google when generating questions.</string>
+    <string name="api_key_saved_format">Current key: %1$s</string>
+    <string name="api_key_input_label">Gemini API key</string>
+    <string name="api_key_replace_label">Replace API key</string>
+    <string name="api_key_placeholder">Paste AIza…</string>
+    <string name="api_key_toggle_visibility">Toggle API key visibility</string>
+    <string name="api_key_get_free_link">Get a free key at Google AI Studio</string>
+    <string name="api_key_remove">Remove saved key</string>
+</resources>

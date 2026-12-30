@@ -1,11 +1,24 @@
-<div align="center">
+# CloseRead
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+A clean, mobile-friendly Android reading comprehension practice app built with Kotlin, Jetpack Compose, and Material 3.
 
-  <h1>Built with AI Studio</h2>
+Paste any passage, choose a difficulty (**Easy / Class 9**, **Medium**, or **Hard / Competitive Exam**) and question count (**5–10**), and generate balanced multiple-choice questions using **your own Gemini API key**.
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+## Features
+- **Bring Your Own API Key (BYOK)**: No keys are bundled in the repo or APK. Each user enters their own free Gemini API key inside the app.
+- **Difficulty Levels**:
+  - *Easy*: Class 9 level, simple English, direct answers.
+  - *Medium*: Balanced comprehension with inference and plausible distractors.
+  - *Hard*: Competitive exam level with nuanced, closely matched options.
+- **Mobile-Friendly Passage Highlighter**: Select text with native touch handles to highlight in **yellow**, **green**, or **pink**. Tap any highlight to remove it (with Undo).
+- **Hidden Answers & Evidence Quotes**: Answers stay hidden until you tap **Check answers**, revealing your score, skill breakdown, short explanations, and exact supporting quotes with one-tap **Show in passage** jumps.
+- **Try Again & New Passage**: Retry the same passage cleanly or start fresh anytime.
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## Getting Started (Free)
+1. Get a free Gemini API key from [Google AI Studio](https://aistudio.google.com/apikey).
+2. Open this project in Android Studio and run it on your device or emulator.
+3. Inside CloseRead, tap **Add API key** (top-right corner of the home screen), paste your key, and tap **Save**.
 
-</div>
+## Privacy
+- Your Gemini API key is stored only in private on-device storage (`MODE_PRIVATE`, excluded from Android cloud backups and device transfers).
+- Requests go directly from your device to Google's Gemini API (`generativelanguage.googleapis.com`) using the `x-goog-api-key` header.

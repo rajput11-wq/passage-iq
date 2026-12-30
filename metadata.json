@@ -1,0 +1,6 @@
+{
+  "name": "CloseRead",
+  "description": "Practice reading comprehension with AI-generated multiple-choice questions, interactive passage highlighting, and quoted evidence explanations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
