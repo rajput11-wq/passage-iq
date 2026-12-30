@@ -1,4 +1,5 @@
-# CloseRead
+# close read
+
 
 A clean, mobile-friendly Android reading comprehension practice app built with Kotlin, Jetpack Compose, and Material 3.
 
