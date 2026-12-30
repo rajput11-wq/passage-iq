@@ -23,3 +23,7 @@ Paste any passage, choose a difficulty (**Easy / Class 9**, **Medium**, or **Har
 ## Privacy
 - Your Gemini API key is stored only in private on-device storage (`MODE_PRIVATE`, excluded from Android cloud backups and device transfers).
 - Requests go directly from your device to Google's Gemini API (`generativelanguage.googleapis.com`) using the `x-goog-api-key` header.
+
+## License
+This project is licensed under the [MIT License](LICENSE).
+
